@@ -1,0 +1,42 @@
+[
+    {
+        "name": "binod",
+        "email": "NP03CY4S250001@heraldcollege.edu.np",
+        "password": "$2y$10$HpQDJ5AlgLM0Ls8C4t0Y1.JK\/6kuKIFeO30TLKxYYIr515WeKMHwK"
+    },
+    {
+        "name": "Binod",
+        "email": "NP03CY4S250001@heraldcollege.edu.np",
+        "password": "$2y$10$nLWa2FLAFMRzH9gjO\/h4Nu4N8rmrBE5brCP1dHvWpqcUcP\/7ARmnS"
+    },
+    {
+        "name": "Ram",
+        "email": "ram@gmail.com",
+        "password": "$2y$10$sCnFQieVd4agZdTYhC6JY.4uabhtC4t2nz7h1RdvWekjjO8AqIx6."
+    },
+    {
+        "name": "Sita",
+        "email": "sita@gmail.com",
+        "password": "$2y$10$XnbJPBOiObtrJvACnpyRU.OzfQyDb9jIue9tMFuFaSPSLq\/pj08.q"
+    },
+    {
+        "name": "Hari",
+        "email": "hari@gmail.com",
+        "password": "$2y$10$PGzq\/odJ86bWd4uJBNFpWeKs9Iik3wK1hgyI9510ol0ZLOCuy4kJi"
+    },
+    {
+        "name": "Rita",
+        "email": "rita@gmail.com",
+        "password": "$2y$10$DfIJkgg89Vrw2C7RGLkEjOwXg45jKrcSrSLCGTVAtAvXI4kJq6KY."
+    },
+    {
+        "name": "Ram",
+        "email": "ram@gmail.com",
+        "password": "$2y$10$qDAQnXj1oHfVDZDJvdQTse5B16dmne3wozcMivV4BFNCgoFNeiyZ."
+    },
+    {
+        "name": "Binod",
+        "email": "binod@gmail.com",
+        "password": "$2y$10$8VxKy.uZP.3dF6xkZq3q6OdslejaTuxsTypXCnM1jFMC63xwOVlBm"
+    }
+]
